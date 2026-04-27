@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-sas",
+    "title": "PF2e Source: Shadows at Sundown",
+    "description": "PF2e content pack for source Shadows at Sundown.",
+    "sources": [
+      "sas"
+    ]
+  },
+  "counts": {
+    "resource_instances": 16,
+    "source_instances": 1
+  }
+}

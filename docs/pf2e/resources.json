@@ -1,0 +1,106 @@
+{
+  "resources": [
+    {
+      "id": "gray_maiden_plate__sas_",
+      "name": "Gray Maiden Plate",
+      "path": "resources/armor_gray_maiden_plate_sas.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "lorthact__sas_",
+      "name": "Lorthact",
+      "path": "resources/monster_lorthact_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "aliriel__sas_",
+      "name": "Aliriel",
+      "path": "resources/monster_aliriel_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "lorthact__sas_",
+      "name": "Lorthact",
+      "path": "resources/deity_lorthact_sas.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "strigoi_servants__sas_",
+      "name": "Strigoi Servants",
+      "path": "resources/monster_strigoi_servants_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "profane_ghouls__sas_",
+      "name": "Profane Ghouls",
+      "path": "resources/monster_profane_ghouls_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "scarlet_walker__sas_",
+      "name": "Scarlet Walker",
+      "path": "resources/monster_scarlet_walker_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "ibrique__sas_",
+      "name": "Ibrique",
+      "path": "resources/monster_ibrique_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "ileosas_shell__sas_",
+      "name": "Ileosa's Shell",
+      "path": "resources/monster_ileosa_s_shell_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "acolytes_of_pharasma__sas_",
+      "name": "Acolytes of Pharasma",
+      "path": "resources/monster_acolytes_of_pharasma_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "strigoi_progenitor__sas_",
+      "name": "Strigoi Progenitor",
+      "path": "resources/monster_strigoi_progenitor_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "bishop_keppira_dbear__sas_",
+      "name": "Bishop Keppira D'bear",
+      "path": "resources/monster_bishop_keppira_d_bear_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "horn_of_the_sun_aurochs__sas_",
+      "name": "Horn of the Sun Aurochs",
+      "path": "resources/item_horn_of_the_sun_aurochs_sas.rpg",
+      "updated_at": "2026-04-20T18:19:34.273986+00:00"
+    },
+    {
+      "id": "yniesse_zenderholm__sas_",
+      "name": "Yniesse Zenderholm",
+      "path": "resources/monster_yniesse_zenderholm_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "abridan_ashau__sas_",
+      "name": "Abridan Ashau",
+      "path": "resources/monster_abridan_ashau_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    },
+    {
+      "id": "sas",
+      "name": "source_sas",
+      "path": "resources/source_source_sas.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "loreavor__sas_",
+      "name": "Loreavor",
+      "path": "resources/monster_loreavor_sas.rpg",
+      "updated_at": "2026-04-15T14:13:09.121080"
+    }
+  ]
+}
